@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "India_Foreign_Trade_Analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2ecf1219-6b97-4294-863d-2840833cd833"
+  }
+}

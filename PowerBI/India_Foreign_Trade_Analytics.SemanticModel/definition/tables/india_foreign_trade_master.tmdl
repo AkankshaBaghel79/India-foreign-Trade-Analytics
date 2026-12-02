@@ -1,0 +1,70 @@
+table india_foreign_trade_master
+	lineageTag: 3872f930-2550-47c8-b356-e4a1cd138aaf
+
+	column financial_year
+		dataType: string
+		lineageTag: 8eae8d1f-6e31-4b60-be36-a7b16f2d6eb8
+		summarizeBy: none
+		sourceColumn: financial_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column hs_code
+		dataType: int64
+		formatString: 0
+		lineageTag: b511e2d6-a7b9-4ef9-9c0e-f3ef098b5005
+		summarizeBy: sum
+		sourceColumn: hs_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column commodity
+		dataType: string
+		lineageTag: 24f4aab9-9993-46c4-917c-bb7f4ca728b2
+		summarizeBy: none
+		sourceColumn: commodity
+
+		annotation SummarizationSetBy = Automatic
+
+	column export_value_usd_mn
+		dataType: double
+		lineageTag: 96bffd53-af45-49c1-b04d-1b44808d877d
+		summarizeBy: sum
+		sourceColumn: export_value_usd_mn
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column share_pct
+		dataType: double
+		lineageTag: 149c2eda-89af-462b-80a9-a8d9e4a48b7f
+		summarizeBy: sum
+		sourceColumn: share_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column growth_pct
+		dataType: double
+		lineageTag: 592d5293-ec06-43cb-9e07-71fe218f94f1
+		summarizeBy: sum
+		sourceColumn: growth_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition india_foreign_trade_master = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("E:\India_Foreign_Trade_Analytics\DATA\Processed_Data\india_foreign_trade_master.csv"),[Delimiter=",", Columns=6, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"financial_year", type text}, {"hs_code", Int64.Type}, {"commodity", type text}, {"export_value_usd_mn", type number}, {"share_pct", type number}, {"growth_pct", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

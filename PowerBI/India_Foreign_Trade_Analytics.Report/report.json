@@ -1,0 +1,42 @@
+{
+  "config": "{\"version\":\"5.59\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":\"5.63\",\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true,\"useEnhancedTooltips\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{}",
+      "displayName": "Page 1",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "3fcaa03fe68294eac3c7",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"8f1f87109f31c18b7fef\",\"layouts\":[{\"id\":0,\"position\":{\"x\":229.1602874420007,\"y\":144.08281545754537,\"z\":0,\"width\":499.48709358615724,\"height\":377.35975476976165,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"lineClusteredColumnComboChart\",\"projections\":{\"Category\":[{\"queryRef\":\"india_foreign_trade_master.financial_year\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(india_foreign_trade_master.export_value_usd_mn)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"i\",\"Entity\":\"india_foreign_trade_master\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"financial_year\"},\"Name\":\"india_foreign_trade_master.financial_year\",\"NativeReferenceName\":\"financial_year\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"export_value_usd_mn\"}},\"Function\":0},\"Name\":\"Sum(india_foreign_trade_master.export_value_usd_mn)\",\"NativeReferenceName\":\"Sum of export_value_usd_mn\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"financial_year\"}}}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'India''s Annual Merchandise Export Performance (2021–2026)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 377.36,
+          "width": 499.49,
+          "x": 229.16,
+          "y": 144.08,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

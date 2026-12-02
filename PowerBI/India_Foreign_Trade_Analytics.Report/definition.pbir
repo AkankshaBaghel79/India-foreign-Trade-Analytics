@@ -1,0 +1,8 @@
+{
+  "version": "4.0",
+  "datasetReference": {
+    "byPath": {
+      "path": "../India_Foreign_Trade_Analytics.SemanticModel"
+    }
+  }
+}
