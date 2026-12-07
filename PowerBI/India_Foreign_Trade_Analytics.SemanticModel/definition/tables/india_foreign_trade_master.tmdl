@@ -1,6 +1,49 @@
 table india_foreign_trade_master
 	lineageTag: 3872f930-2550-47c8-b356-e4a1cd138aaf
 
+	measure 'Total Exports' =
+			
+			SUM('india_foreign_trade_master'[export_value_usd_mn])
+		lineageTag: 0f9d691f-810e-4f95-89b1-dd39f9a3d1d9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Latest Year Exports' =
+			
+			CALCULATE(
+			    SUM('india_foreign_trade_master'[export_value_usd_mn]),
+			    'india_foreign_trade_master'[financial_year] = "2025-26"
+			)
+		lineageTag: 20f640f3-14e7-4158-92da-6bb9daac0ca2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'YoY Growth' =
+			
+			DIVIDE(
+			    CALCULATE(
+			        SUM('india_foreign_trade_master'[export_value_usd_mn]),
+			        'india_foreign_trade_master'[financial_year] = "2025-26"
+			    )
+			    -
+			    CALCULATE(
+			        SUM('india_foreign_trade_master'[export_value_usd_mn]),
+			        'india_foreign_trade_master'[financial_year] = "2024-25"
+			    ),
+			    CALCULATE(
+			        SUM('india_foreign_trade_master'[export_value_usd_mn]),
+			        'india_foreign_trade_master'[financial_year] = "2024-25"
+			    )
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: d4676b26-4080-4f91-b002-2e626641aa8e
+
+	measure 'Total Commodities' =
+			
+			DISTINCTCOUNT('india_foreign_trade_master'[hs_code])
+		formatString: 0
+		lineageTag: c30470b0-9304-450b-acb2-711179be5796
+
 	column financial_year
 		dataType: string
 		lineageTag: 8eae8d1f-6e31-4b60-be36-a7b16f2d6eb8

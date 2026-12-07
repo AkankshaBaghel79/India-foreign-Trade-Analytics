@@ -19,7 +19,7 @@
   ],
   "sections": [
     {
-      "config": "{}",
+      "config": "{\"objects\":{\"outspacePane\":[{\"properties\":{\"width\":{\"expr\":{\"Literal\":{\"Value\":\"183L\"}}}}}]}}",
       "displayName": "Page 1",
       "displayOption": 1,
       "filters": "[]",
@@ -27,13 +27,117 @@
       "name": "3fcaa03fe68294eac3c7",
       "visualContainers": [
         {
-          "config": "{\"name\":\"8f1f87109f31c18b7fef\",\"layouts\":[{\"id\":0,\"position\":{\"x\":229.1602874420007,\"y\":144.08281545754537,\"z\":0,\"width\":499.48709358615724,\"height\":377.35975476976165,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"lineClusteredColumnComboChart\",\"projections\":{\"Category\":[{\"queryRef\":\"india_foreign_trade_master.financial_year\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(india_foreign_trade_master.export_value_usd_mn)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"i\",\"Entity\":\"india_foreign_trade_master\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"financial_year\"},\"Name\":\"india_foreign_trade_master.financial_year\",\"NativeReferenceName\":\"financial_year\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"export_value_usd_mn\"}},\"Function\":0},\"Name\":\"Sum(india_foreign_trade_master.export_value_usd_mn)\",\"NativeReferenceName\":\"Sum of export_value_usd_mn\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"financial_year\"}}}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'India''s Annual Merchandise Export Performance (2021–2026)'\"}}}}}]}}}",
+          "config": "{\"name\":\"146604067991af1815c7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":162.65870084485823,\"y\":205.92315622272997,\"z\":1000,\"width\":253.7193763919822,\"height\":65.56792873051225,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"YEAR-ON-YEAR GROWTH\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"14pt\",\"color\":\"#1f2937\"}}]},{\"textRuns\":[{\"value\":\"FY 2025–26 vs FY 2024–25\",\"textStyle\":{\"color\":\"#777777\"}}]}]}}]}},\"parentGroupName\":\"953a7673cc4187abfed7\"}",
           "filters": "[]",
-          "height": 377.36,
-          "width": 499.49,
-          "x": 229.16,
-          "y": 144.08,
+          "height": 65.57,
+          "width": 253.72,
+          "x": 162.66,
+          "y": 205.92,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"3b1fee619a64c4eacd10\",\"layouts\":[{\"id\":0,\"position\":{\"x\":192.5833972275974,\"y\":193.34360509693676,\"z\":1000,\"width\":303.56284153005464,\"height\":71.34426229508196,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"TOTAL COMMODITY\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"14pt\",\"color\":\"#1f2937\"}}]},{\"textRuns\":[{\"value\":\"HS Commodity Groups | 2021–22 to 2025–26\",\"textStyle\":{\"color\":\"#777777\"}}]}]}}]}},\"parentGroupName\":\"6cb2abfd85f043512c3c\"}",
+          "filters": "[]",
+          "height": 71.34,
+          "width": 303.56,
+          "x": 192.58,
+          "y": 193.34,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"4348442181700b9ade7b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":386.28062360801783,\"z\":1000,\"width\":457.5501113585746,\"height\":333.5412026726058,\"tabOrder\":2000}}],\"singleVisualGroup\":{\"displayName\":\"Group 2\",\"groupMode\":0}}",
+          "height": 333.54,
+          "width": 457.55,
+          "x": 0.00,
+          "y": 386.28,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"6cb2abfd85f043512c3c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":773.5956284153006,\"y\":295.1693989071038,\"z\":4000,\"width\":496.6120218579235,\"height\":331.5409836065574}}],\"singleVisualGroup\":{\"displayName\":\"Group 4\",\"groupMode\":0}}",
+          "height": 331.54,
+          "width": 496.61,
+          "x": 773.60,
+          "y": 295.17,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"77566dfb5c620e66d658\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":0,\"z\":1000,\"width\":456.9483575939296,\"height\":333.4488014874621,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"india_foreign_trade_master.Total Exports\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"i\",\"Entity\":\"india_foreign_trade_master\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"Total Exports\"},\"Name\":\"india_foreign_trade_master.Total Exports\",\"NativeReferenceName\":\"Total Exports\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"Total Exports\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}},\"labelPrecision\":{\"expr\":{\"Literal\":{\"Value\":\"2L\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]}},\"parentGroupName\":\"de9ddffc75af11f1849a\"}",
+          "filters": "[]",
+          "height": 333.45,
+          "width": 456.95,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"887a81723919df783113\",\"layouts\":[{\"id\":0,\"position\":{\"x\":79.58860282416788,\"y\":198.97150706041978,\"z\":2000,\"width\":318.3544112966716,\"height\":69.9830817936649,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"TOTAL MERCHANDISE EXPORTS\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"14pt\",\"color\":\"#1f2937\"}}]},{\"textRuns\":[{\"value\":\"USD Million | 2021–22 to 2025–26\"}]},{\"textRuns\":[{\"value\":\"\"}]}]}}]}},\"parentGroupName\":\"de9ddffc75af11f1849a\"}",
+          "filters": "[]",
+          "height": 69.98,
+          "width": 318.35,
+          "x": 79.59,
+          "y": 198.97,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"8f1f87109f31c18b7fef\",\"layouts\":[{\"id\":0,\"position\":{\"x\":30.188780381580933,\"y\":26.07212851136535,\"z\":0,\"width\":456.9483575939296,\"height\":333.4488014874621,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"lineClusteredColumnComboChart\",\"projections\":{\"Category\":[{\"queryRef\":\"india_foreign_trade_master.financial_year\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(india_foreign_trade_master.export_value_usd_mn)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"i\",\"Entity\":\"india_foreign_trade_master\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"financial_year\"},\"Name\":\"india_foreign_trade_master.financial_year\",\"NativeReferenceName\":\"Financial Year\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"export_value_usd_mn\"}},\"Function\":0},\"Name\":\"Sum(india_foreign_trade_master.export_value_usd_mn)\",\"NativeReferenceName\":\"Exports (USD Million)\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"financial_year\"}}}]},\"columnProperties\":{\"india_foreign_trade_master.financial_year\":{\"displayName\":\"Financial Year\"},\"Sum(india_foreign_trade_master.export_value_usd_mn)\":{\"displayName\":\"Exports (USD Million)\"}},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'India''s Annual Merchandise Export Performance (2021–2026)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 333.45,
+          "width": 456.95,
+          "x": 30.19,
+          "y": 26.07,
           "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"953a7673cc4187abfed7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":372.02672605790644,\"y\":387.70601336302894,\"z\":3000,\"width\":456.1247216035635,\"height\":332.11581291759467,\"tabOrder\":4000}}],\"singleVisualGroup\":{\"displayName\":\"Group 3\",\"groupMode\":0}}",
+          "height": 332.12,
+          "width": 456.12,
+          "x": 372.03,
+          "y": 387.71,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"9bfc02e73bcc0c41d32e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":0,\"z\":0,\"width\":457.5501113585746,\"height\":332.11581291759467,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"india_foreign_trade_master.Total Commodities\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"i\",\"Entity\":\"india_foreign_trade_master\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"Total Commodities\"},\"Name\":\"india_foreign_trade_master.Total Commodities\",\"NativeReferenceName\":\"Total Commodities\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"Total Commodities\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"parentGroupName\":\"6cb2abfd85f043512c3c\"}",
+          "filters": "[]",
+          "height": 332.12,
+          "width": 457.55,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"a6ba4378c58b42f41d0d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":97.42742759510213,\"y\":196.2270724802761,\"z\":1000,\"width\":300.5155865257375,\"height\":61.749778053233726,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"LATEST YEAR EXPORTS\",\"textStyle\":{\"fontWeight\":\"bold\",\"fontSize\":\"14pt\",\"color\":\"#1f2937\"}}]},{\"textRuns\":[{\"value\":\"USD Million | FY 2025–26\"}]}]}}]}},\"parentGroupName\":\"4348442181700b9ade7b\"}",
+          "filters": "[]",
+          "height": 61.75,
+          "width": 300.52,
+          "x": 97.43,
+          "y": 196.23,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"b58c10b90cb3ed19bfa7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":0,\"z\":0,\"width\":456.9483575939296,\"height\":333.4488014874621,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"india_foreign_trade_master.Latest Year Exports\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"i\",\"Entity\":\"india_foreign_trade_master\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"Latest Year Exports\"},\"Name\":\"india_foreign_trade_master.Latest Year Exports\",\"NativeReferenceName\":\"Latest Year Exports\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"Latest Year Exports\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}},\"labelPrecision\":{\"expr\":{\"Literal\":{\"Value\":\"2L\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"parentGroupName\":\"4348442181700b9ade7b\"}",
+          "filters": "[]",
+          "height": 333.45,
+          "width": 456.95,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"bc955fae535f4572bfe4\",\"layouts\":[{\"id\":0,\"position\":{\"x\":0,\"y\":0,\"z\":0,\"width\":456.9483575939296,\"height\":333.4488014874621,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"india_foreign_trade_master.YoY Growth\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"i\",\"Entity\":\"india_foreign_trade_master\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"YoY Growth\"},\"Name\":\"india_foreign_trade_master.YoY Growth\",\"NativeReferenceName\":\"YoY Growth\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"i\"}},\"Property\":\"YoY Growth\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"labels\":[{\"properties\":{\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1D\"}}},\"labelPrecision\":{\"expr\":{\"Literal\":{\"Value\":\"2L\"}}}}}],\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}},\"parentGroupName\":\"953a7673cc4187abfed7\"}",
+          "filters": "[]",
+          "height": 333.45,
+          "width": 456.95,
+          "x": 0.00,
+          "y": 0.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"de9ddffc75af11f1849a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":534.521158129176,\"y\":0,\"z\":2000,\"width\":457.5501113585746,\"height\":333.5412026726058,\"tabOrder\":1000}}],\"singleVisualGroup\":{\"displayName\":\"Group 1\",\"groupMode\":0}}",
+          "height": 333.54,
+          "width": 457.55,
+          "x": 534.52,
+          "y": 0.00,
+          "z": 2000.00
         }
       ],
       "width": 1280.00

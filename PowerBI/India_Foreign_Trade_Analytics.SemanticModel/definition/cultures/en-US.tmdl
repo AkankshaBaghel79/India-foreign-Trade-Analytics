@@ -2,8 +2,611 @@ cultureInfo en-US
 
 	linguisticMetadata =
 			{
-			  "Version": "1.0.0",
-			  "Language": "en-US"
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "india_foreign_trade_master": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "india_foreign_trade_master"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "india foreign trade master": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "india_foreign_trade_master": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "india foreign trade controller": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "india foreign trade ruler": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "india foreign trade leader": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "india foreign trade owner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.489
+			          }
+			        },
+			        {
+			          "india foreign trade chief": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "india foreign trade boss": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.474
+			          }
+			        },
+			        {
+			          "india foreign trade teacher": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.464
+			          }
+			        },
+			        {
+			          "india foreign trade guru": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.464
+			          }
+			        },
+			        {
+			          "india foreign trade instructor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.464
+			          }
+			        },
+			        {
+			          "india foreign trade trainer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.464
+			          }
+			        }
+			      ]
+			    },
+			    "india_foreign_trade_master.financial_year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "india_foreign_trade_master",
+			          "ConceptualProperty": "financial_year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "financial year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "financial_year": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "financial yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "india_foreign_trade_master.hs_code": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "india_foreign_trade_master",
+			          "ConceptualProperty": "hs_code"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hs code": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hs_code": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "hs id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "hs key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "india_foreign_trade_master.commodity": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "india_foreign_trade_master",
+			          "ConceptualProperty": "commodity"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "commodity": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "product": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "service": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "india_foreign_trade_master.export_value_usd_mn": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "india_foreign_trade_master",
+			          "ConceptualProperty": "export_value_usd_mn"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "export value usd mn": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "export_value_usd_mn": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "mn": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "usd mn": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "value usd mn": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "india_foreign_trade_master.share_pct": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "india_foreign_trade_master",
+			          "ConceptualProperty": "share_pct"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "share pct": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "share_pct": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "india_foreign_trade_master.growth_pct": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "india_foreign_trade_master",
+			          "ConceptualProperty": "growth_pct"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "growth pct": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "growth_pct": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "india_foreign_trade_master.total_exports": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "india_foreign_trade_master",
+			          "ConceptualProperty": "Total Exports"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total exports": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "exports": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "aggregate export": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall export": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "india_foreign_trade_master_has_total_exports": {
+			      "Binding": {
+			        "ConceptualEntity": "india_foreign_trade_master"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "india_foreign_trade_master": {
+			          "Target": {
+			            "Entity": "india_foreign_trade_master"
+			          }
+			        },
+			        "india_foreign_trade_master.total_exports": {
+			          "Target": {
+			            "Entity": "india_foreign_trade_master.total_exports"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "india_foreign_trade_master"
+			            },
+			            "Object": {
+			              "Role": "india_foreign_trade_master.total_exports"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "india_foreign_trade_masters_have_total_exports"
+			        }
+			      ]
+			    },
+			    "india_foreign_trade_master_has_growth_pct": {
+			      "Binding": {
+			        "ConceptualEntity": "india_foreign_trade_master"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "india_foreign_trade_master": {
+			          "Target": {
+			            "Entity": "india_foreign_trade_master"
+			          }
+			        },
+			        "india_foreign_trade_master.growth_pct": {
+			          "Target": {
+			            "Entity": "india_foreign_trade_master.growth_pct"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "india_foreign_trade_master"
+			            },
+			            "Object": {
+			              "Role": "india_foreign_trade_master.growth_pct"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "india_foreign_trade_masters_have_growth_pcts"
+			        }
+			      ]
+			    },
+			    "india_foreign_trade_master_has_share_pct": {
+			      "Binding": {
+			        "ConceptualEntity": "india_foreign_trade_master"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "india_foreign_trade_master": {
+			          "Target": {
+			            "Entity": "india_foreign_trade_master"
+			          }
+			        },
+			        "india_foreign_trade_master.share_pct": {
+			          "Target": {
+			            "Entity": "india_foreign_trade_master.share_pct"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "india_foreign_trade_master"
+			            },
+			            "Object": {
+			              "Role": "india_foreign_trade_master.share_pct"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "india_foreign_trade_masters_have_share_pcts"
+			        }
+			      ]
+			    },
+			    "india_foreign_trade_master_has_export_value_usd_mn": {
+			      "Binding": {
+			        "ConceptualEntity": "india_foreign_trade_master"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "india_foreign_trade_master": {
+			          "Target": {
+			            "Entity": "india_foreign_trade_master"
+			          }
+			        },
+			        "india_foreign_trade_master.export_value_usd_mn": {
+			          "Target": {
+			            "Entity": "india_foreign_trade_master.export_value_usd_mn"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "india_foreign_trade_master"
+			            },
+			            "Object": {
+			              "Role": "india_foreign_trade_master.export_value_usd_mn"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "india_foreign_trade_masters_have_export_value_usd_mn"
+			        }
+			      ]
+			    },
+			    "india_foreign_trade_master_has_commodity": {
+			      "Binding": {
+			        "ConceptualEntity": "india_foreign_trade_master"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "india_foreign_trade_master": {
+			          "Target": {
+			            "Entity": "india_foreign_trade_master"
+			          }
+			        },
+			        "india_foreign_trade_master.commodity": {
+			          "Target": {
+			            "Entity": "india_foreign_trade_master.commodity"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "india_foreign_trade_master"
+			            },
+			            "Object": {
+			              "Role": "india_foreign_trade_master.commodity"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "india_foreign_trade_masters_have_commodities"
+			        }
+			      ]
+			    },
+			    "india_foreign_trade_master_has_hs_code": {
+			      "Binding": {
+			        "ConceptualEntity": "india_foreign_trade_master"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "india_foreign_trade_master": {
+			          "Target": {
+			            "Entity": "india_foreign_trade_master"
+			          }
+			        },
+			        "india_foreign_trade_master.hs_code": {
+			          "Target": {
+			            "Entity": "india_foreign_trade_master.hs_code"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "india_foreign_trade_master"
+			            },
+			            "Object": {
+			              "Role": "india_foreign_trade_master.hs_code"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "india_foreign_trade_masters_have_hs_codes"
+			        }
+			      ]
+			    },
+			    "india_foreign_trade_master_has_financial_year": {
+			      "Binding": {
+			        "ConceptualEntity": "india_foreign_trade_master"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "india_foreign_trade_master": {
+			          "Target": {
+			            "Entity": "india_foreign_trade_master"
+			          }
+			        },
+			        "india_foreign_trade_master.financial_year": {
+			          "Target": {
+			            "Entity": "india_foreign_trade_master.financial_year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "india_foreign_trade_master"
+			            },
+			            "Object": {
+			              "Role": "india_foreign_trade_master.financial_year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "india_foreign_trade_masters_have_financial_years"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.0.0"
+			    }
+			  }
 			}
 		contentType: json
 
